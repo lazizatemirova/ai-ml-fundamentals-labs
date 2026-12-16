@@ -1,19 +1,21 @@
 # AI/ML Fundamentals Labs
 
-Hands-on labs from the AI/ML Fundamentals course, by Laziza Temirova.
-Each folder has a Jupyter/Colab notebook, and most also have a problem documentation file written before coding.
+Hands-on labs from the AI/ML Fundamentals course, by Laziza Temirova. Each folder has its own README with the problem, method and results.
 
-| # | Project | Task | Libraries |
-|---|---------|------|-----------|
-| 01 | [Student study hours](01-student-study-hours) | Linear regression: predict a test score from study hours (Kaggle, 25 rows) | pandas, NumPy, Matplotlib, Seaborn, scikit-learn |
-| 02 | [Telco churn: encoding and scaling](02-telco-churn-encoding-scaling) | Data checks, categorical encoding and feature scaling on customer churn data | pandas, scikit-learn |
-| 03 | [House prices (Ames, Iowa)](03-house-prices-ames) | End-to-end regression with 5-fold cross-validation, metric: log RMSE | pandas, NumPy, Matplotlib, Seaborn, scikit-learn |
-| 04 | [Hotel bookings](04-hotel-bookings) | Data cleaning and exploration of 119,390 hotel booking records | pandas, Seaborn, KaggleHub |
-| 05 | [Credit card fraud detection](05-credit-card-fraud-detection) | Unsupervised anomaly detection: score each transaction, review the top 1% first | NumPy, SciPy, scikit-learn, Matplotlib |
+| # | Project | Task | Main result |
+|---|---------|------|-------------|
+| 01 | [Student study hours](01-student-study-hours) | Linear regression: test score from study hours (25 rows) | About +9.7 points per study hour |
+| 02 | [Telco churn: encoding and scaling](02-telco-churn-encoding-scaling) | Compare encodings, scalers and models for churn | Logistic Regression best, recall 0.78 with balanced classes |
+| 03 | [House prices (Ames, Iowa)](03-house-prices-ames) | 8 regression models, 5-fold cross-validation | Ridge + Gradient Boosting blend, log RMSE 0.106 |
+| 04 | [Hotel bookings](04-hotel-bookings) | Cleaning and EDA of 119,390 bookings | 118,581 clean rows, 4 new features |
+| 05 | [Credit card fraud detection](05-credit-card-fraud-detection) | Unsupervised anomaly detection | Isolation Forest catches 41 of 49 frauds in the top 1% |
+
+## Tools
+Python, pandas, NumPy, scikit-learn, SciPy, Matplotlib, Seaborn. Install with `pip install -r requirements.txt`.
 
 ## Data
-Datasets are not stored in this repository. Each notebook explains where to get its data (Kaggle or a public URL).
+Datasets are not stored in this repository. Each notebook says where to get its data (Kaggle, a public URL, or the course files).
 Upload the CSV files to Colab or put them next to the notebook before running.
 
 ## Run
-Open any notebook in Google Colab or Jupyter and run the cells from top to bottom.
+Open a notebook in Google Colab or Jupyter and run the cells from top to bottom.
