@@ -10,9 +10,10 @@ Hands-on labs from the AI/ML Fundamentals course, by Laziza Temirova. Each folde
 | 04 | [Hotel bookings](04-hotel-bookings) | Cleaning and EDA of 119,390 bookings | 118,581 clean rows, 4 new features |
 | 05 | [Credit card fraud detection](05-credit-card-fraud-detection) | Unsupervised anomaly detection | Isolation Forest catches 41 of 49 frauds in the top 1% |
 | 06 | [Computer vision lab](06-computer-vision-lab) | Label images yourself, then compare with YOLO11 (classification, detection, segmentation, pose, tracking) | Lab notebook, results to be added |
+| 07 | [CNN interactive lab](07-cnn-interactive-lab) | Build, train and test a CNN in PyTorch, with visual explanations | Lab notebook, results to be added |
 
 ## Tools
-Python, pandas, NumPy, scikit-learn, SciPy, Matplotlib, Seaborn, Ultralytics YOLO (lab 06, installed inside that notebook). For the other labs: `pip install -r requirements.txt`.
+Python, pandas, NumPy, scikit-learn, SciPy, Matplotlib, Seaborn, Ultralytics YOLO and PyTorch (labs 06 and 07, installed or preinstalled in Colab). For the other labs: `pip install -r requirements.txt`.
 
 ## Data
 Datasets are not stored in this repository. Each notebook says where to get its data (Kaggle, a public URL, or the course files).
